@@ -114,6 +114,11 @@ p {
   text-align: justify;
 }
 
+.section-title,
+#content-title {
+  text-align: center;
+}
+
 .phone,
 .sub-logo {
   font-family: "Quicksand", sans-serif;
